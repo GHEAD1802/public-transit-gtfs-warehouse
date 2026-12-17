@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: fact_stop_event
+    description: Scheduled versus observed transit stop arrivals.
+    columns:
+      - name: trip_id
+        tests: [not_null]
+      - name: stop_id
+        tests:
+          - relationships:
+              to: ref('dim_stop')
+              field: stop_id
+      - name: delay_minutes
+        tests: [not_null]
+
+  - name: mart_route_reliability
+    description: Route-level delay and late-arrival mart.
+    columns:
+      - name: route_id
+        tests: [unique, not_null]
