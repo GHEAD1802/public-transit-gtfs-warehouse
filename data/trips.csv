@@ -1,0 +1,5 @@
+trip_id,route_id,service_id,direction_id
+T100,R1,WEEKDAY,0
+T101,R1,WEEKDAY,0
+T200,R2,WEEKDAY,0
+T300,R3,WEEKDAY,1

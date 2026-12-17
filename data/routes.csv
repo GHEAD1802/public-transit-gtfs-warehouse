@@ -1,0 +1,4 @@
+route_id,route_short_name,route_long_name,route_type
+R1,1,Riverfront - University,bus
+R2,2,Airport - Downtown,bus
+R3,3,North Loop,tram
